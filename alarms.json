@@ -1,0 +1,13 @@
+{
+  "alarms": [
+    {
+      "id": 1,
+      "name": "Morning",
+      "enabled": true,
+      "time": "08:30",
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "sound": "alarm.wav",
+      "repeat": true
+    }
+  ]
+}

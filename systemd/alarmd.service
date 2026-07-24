@@ -1,0 +1,15 @@
+[Unit]
+Description=HSalarm alarm clock daemon
+# GUI user services should track the graphical session, not just any
+# login (e.g. an SSH-only session with no D-Bus/Wayland available).
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/python3 /data/code/extra/HSalarm/alarmd.py
+WorkingDirectory=/data/code/extra/HSalarm
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
